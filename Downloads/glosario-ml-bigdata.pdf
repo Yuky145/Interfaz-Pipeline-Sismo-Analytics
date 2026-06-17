@@ -1,0 +1,2066 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 4982
+>>
+stream
+0.200025 w
+0 G
+BT
+/F2 20 Tf
+23. TL
+0.059 0.09 0.165 rg
+48. 785.8899999999999864 Td
+(Glosario ML & Big Data) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.392 0.455 0.545 rg
+48. 761.8899999999999864 Td
+(Generado el 17 de junio de 2026) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.392 0.455 0.545 rg
+48. 747.8899999999999864 Td
+(54 concepto\(s\)) Tj
+ET
+0.89 0.91 0.94 RG
+48. 737.8899999999999864 m
+547.2799999999999727 737.8899999999999864 l
+S
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 715.8899999999999864 Td
+(1. XGBoost) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 699.8899999999999864 Td
+([Algoritmos de ML]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 685.8899999999999864 Td
+(Gradient boosting optimizado de alto rendimiento.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 670.8899999999999864 Td
+(XGBoost \(Extreme Gradient Boosting\) es una implementación eficiente y escalable de árboles de decisión) Tj
+T* (potenciados por gradiente. Construye árboles de forma secuencial, donde cada nuevo árbol corrige los errores) Tj
+T* (del anterior. Incluye regularización L1/L2, manejo de valores faltantes y paralelización, lo que lo hace muy) Tj
+T* (popular en competiciones y problemas tabulares.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 600.8899999999999864 Td
+(2. Random Forest) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 584.8899999999999864 Td
+([Algoritmos de ML]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 570.8899999999999864 Td
+(Conjunto de árboles de decisión con bagging.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 555.8899999999999864 Td
+(Random Forest es un método de ensamble que entrena múltiples árboles de decisión sobre subconjuntos) Tj
+T* (aleatorios de datos y características \(bagging\). La predicción final se obtiene por votación \(clasificación\) o) Tj
+T* (promedio \(regresión\). Reduce el sobreajuste de un árbol individual y ofrece una medida de importancia de) Tj
+T* (variables.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 485.8899999999999864 Td
+(3. SVM \(Support Vector Machine\)) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 469.8899999999999864 Td
+([Algoritmos de ML]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 455.8899999999999864 Td
+(Encuentra el hiperplano de margen máximo.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 440.8899999999999864 Td
+(Las Máquinas de Vectores de Soporte buscan el hiperplano que separa las clases con el mayor margen posible.) Tj
+T* (Mediante el truco del kernel \(lineal, polinómico, RBF\) pueden modelar fronteras de decisión no lineales. Son) Tj
+T* (eficaces en espacios de alta dimensión y con conjuntos de datos de tamaño moderado.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 383.8899999999999864 Td
+(4. Regresión Logística) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 367.8899999999999864 Td
+([Algoritmos de ML]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 353.8899999999999864 Td
+(Clasificación mediante la función sigmoide.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 338.8899999999999864 Td
+(La Regresión Logística modela la probabilidad de pertenencia a una clase aplicando la función logística) Tj
+T* (\(sigmoide\) a una combinación lineal de las características. Es interpretable, rápida de entrenar y sirve como) Tj
+T* (línea base sólida para problemas de clasificación binaria y multiclase \(softmax\).) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 281.8899999999999864 Td
+(5. Regresión Lineal) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 265.8899999999999864 Td
+([Algoritmos de ML]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 251.8899999999999864 Td
+(Modela una relación lineal entre variables.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 236.8899999999999864 Td
+(La Regresión Lineal ajusta una recta \(o hiperplano\) que minimiza el error cuadrático entre los valores predichos y) Tj
+T* (reales. Es el modelo de regresión más básico, fácil de interpretar a través de sus coeficientes y útil como) Tj
+T* (referencia inicial.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 179.8899999999999864 Td
+(6. K-Means) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 163.8899999999999864 Td
+([Algoritmos de ML]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 149.8899999999999864 Td
+(Agrupamiento en K clústeres por centroides.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 134.8899999999999864 Td
+(K-Means es un algoritmo de clustering no supervisado que particiona los datos en K grupos minimizando la) Tj
+T* (distancia de cada punto al centroide de su clúster. Es rápido y simple, pero requiere fijar K de antemano y es) Tj
+T* (sensible a la escala de las variables y a la inicialización.) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.58 0.639 0.722 rg
+492.1999999999999886 24. Td
+(Página 1 de 8) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 5118
+>>
+stream
+0.200025 w
+0.89 0.91 0.94 RG
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 785.8899999999999864 Td
+(7. DBSCAN) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 769.8899999999999864 Td
+([Algoritmos de ML]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 755.8899999999999864 Td
+(Clustering basado en densidad.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 740.8899999999999864 Td
+(DBSCAN \(Density-Based Spatial Clustering of Applications with Noise\) agrupa puntos densamente conectados y) Tj
+T* (marca como ruido los puntos aislados. No necesita especificar el número de clústeres, detecta formas arbitrarias) Tj
+T* (y es robusto frente a outliers, pero depende de los parámetros eps y min_samples.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 683.8899999999999864 Td
+(8. K-Nearest Neighbors \(KNN\)) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 667.8899999999999864 Td
+([Algoritmos de ML]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 653.8899999999999864 Td
+(Clasifica según los vecinos más cercanos.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 638.8899999999999864 Td
+(KNN es un algoritmo de aprendizaje perezoso que clasifica una muestra según la clase mayoritaria de sus K) Tj
+T* (vecinos más próximos \(o promedio para regresión\). No requiere entrenamiento explícito, pero es costoso en) Tj
+T* (predicción y sensible a la escala de las características.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 581.8899999999999864 Td
+(9. Árbol de Decisión) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 565.8899999999999864 Td
+([Algoritmos de ML]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 551.8899999999999864 Td
+(Reglas jerárquicas de división de datos.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 536.8899999999999864 Td
+(Un Árbol de Decisión divide recursivamente el espacio de características mediante reglas que maximizan la) Tj
+T* (pureza \(Gini o entropía\). Es altamente interpretable y no requiere escalado, pero tiende al sobreajuste si no se) Tj
+T* (poda o limita su profundidad.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 479.8899999999999864 Td
+(10. Gradient Boosting) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 463.8899999999999864 Td
+([Algoritmos de ML]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 449.8899999999999864 Td
+(Ensamble secuencial que minimiza el gradiente.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 434.8899999999999864 Td
+(Gradient Boosting construye modelos débiles \(normalmente árboles\) de manera secuencial, donde cada uno se) Tj
+T* (ajusta al gradiente negativo de la función de pérdida del modelo anterior. Logra alta precisión en datos tabulares;) Tj
+T* (variantes destacadas son XGBoost, LightGBM y CatBoost.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 377.8899999999999864 Td
+(11. Naive Bayes) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 361.8899999999999864 Td
+([Algoritmos de ML]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 347.8899999999999864 Td
+(Clasificador probabilístico basado en Bayes.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 332.8899999999999864 Td
+(Naive Bayes aplica el teorema de Bayes asumiendo independencia condicional entre las características. Pese a) Tj
+T* (esa suposición "ingenua", funciona muy bien en clasificación de texto y problemas de alta dimensión, y es) Tj
+T* (extremadamente rápido de entrenar.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 275.8899999999999864 Td
+(12. PCA \(Análisis de Componentes Principales\)) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 259.8899999999999864 Td
+([Algoritmos de ML]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 245.8899999999999864 Td
+(Reducción de dimensionalidad lineal.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 230.8899999999999864 Td
+(PCA transforma las variables originales en un nuevo conjunto de componentes ortogonales que capturan la) Tj
+T* (máxima varianza. Se usa para reducir dimensionalidad, eliminar redundancia \(correlación\) y visualizar datos de) Tj
+T* (alta dimensión conservando la mayor información posible.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 173.8899999999999864 Td
+(13. Redes Neuronales) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 157.8899999999999864 Td
+([Algoritmos de ML]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 143.8899999999999864 Td
+(Capas de neuronas que aprenden patrones complejos.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 128.8899999999999864 Td
+(Las Redes Neuronales artificiales están formadas por capas de neuronas conectadas que aplican) Tj
+T* (transformaciones no lineales. Mediante retropropagación ajustan sus pesos para aprender representaciones) Tj
+T* (complejas. Son la base del Deep Learning en visión, lenguaje y series temporales.) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.58 0.639 0.722 rg
+492.1999999999999886 24. Td
+(Página 2 de 8) Tj
+ET
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 4913
+>>
+stream
+0.200025 w
+0.89 0.91 0.94 RG
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 785.8899999999999864 Td
+(14. Apache Hadoop) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 769.8899999999999864 Td
+([Big Data]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 755.8899999999999864 Td
+(Framework distribuido para almacenar y procesar datos.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 740.8899999999999864 Td
+(Hadoop es un framework de código abierto para el almacenamiento y procesamiento distribuido de grandes) Tj
+T* (volúmenes de datos en clústeres de hardware común. Sus componentes principales son HDFS) Tj
+T* (\(almacenamiento\), YARN \(gestión de recursos\) y MapReduce \(procesamiento\).) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 683.8899999999999864 Td
+(15. Apache Spark) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 667.8899999999999864 Td
+([Big Data]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 653.8899999999999864 Td
+(Motor de procesamiento en memoria de alta velocidad.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 638.8899999999999864 Td
+(Apache Spark es un motor unificado para procesamiento de datos a gran escala que ejecuta cálculos en) Tj
+T* (memoria, siendo hasta 100x más rápido que MapReduce. Incluye módulos para SQL \(Spark SQL\), streaming,) Tj
+T* (machine learning \(MLlib\) y grafos \(GraphX\).) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 581.8899999999999864 Td
+(16. MapReduce) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 565.8899999999999864 Td
+([Big Data]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 551.8899999999999864 Td
+(Modelo de programación map + reduce.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 536.8899999999999864 Td
+(MapReduce es un modelo de programación para procesar grandes conjuntos de datos en paralelo. La fase Map) Tj
+T* (transforma los datos en pares clave-valor y la fase Reduce agrega los resultados por clave. Es la base del) Tj
+T* (procesamiento por lotes en Hadoop.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 479.8899999999999864 Td
+(17. HDFS) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 463.8899999999999864 Td
+([Big Data]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 449.8899999999999864 Td
+(Sistema de archivos distribuido de Hadoop.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 434.8899999999999864 Td
+(HDFS \(Hadoop Distributed File System\) almacena archivos muy grandes dividiéndolos en bloques replicados a) Tj
+T* (través de múltiples nodos, garantizando tolerancia a fallos y alto rendimiento de lectura. Sigue una arquitectura) Tj
+T* (maestro-esclavo \(NameNode y DataNodes\).) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 377.8899999999999864 Td
+(18. Apache Hive) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 361.8899999999999864 Td
+([Big Data]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 347.8899999999999864 Td
+(Data warehouse con consultas tipo SQL sobre Hadoop.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 332.8899999999999864 Td
+(Hive es una infraestructura de data warehouse construida sobre Hadoop que permite consultar y analizar) Tj
+T* (grandes volúmenes de datos usando HiveQL, un lenguaje similar a SQL. Traduce las consultas a trabajos de) Tj
+T* (MapReduce, Tez o Spark.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 275.8899999999999864 Td
+(19. Apache Kafka) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 259.8899999999999864 Td
+([Big Data]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 245.8899999999999864 Td
+(Plataforma de streaming de eventos distribuida.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 230.8899999999999864 Td
+(Kafka es una plataforma distribuida de streaming que permite publicar, suscribirse y procesar flujos de eventos) Tj
+T* (en tiempo real con alta tolerancia a fallos. Se organiza en topics, productores y consumidores, y es clave en) Tj
+T* (arquitecturas de datos en tiempo real.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 173.8899999999999864 Td
+(20. Spark Streaming) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 157.8899999999999864 Td
+([Big Data]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 143.8899999999999864 Td
+(Procesamiento de flujos de datos en micro-lotes.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 128.8899999999999864 Td
+(Spark Streaming \(y Structured Streaming\) procesa flujos de datos en tiempo casi real dividiéndolos en) Tj
+T* (micro-lotes. Permite aplicar las mismas operaciones que en datos por lotes, integrándose con fuentes como) Tj
+T* (Kafka, sockets o sistemas de archivos.) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.58 0.639 0.722 rg
+492.1999999999999886 24. Td
+(Página 3 de 8) Tj
+ET
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 5005
+>>
+stream
+0.200025 w
+0.89 0.91 0.94 RG
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 785.8899999999999864 Td
+(21. Data Lake) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 769.8899999999999864 Td
+([Big Data]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 755.8899999999999864 Td
+(Repositorio de datos crudos a gran escala.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 740.8899999999999864 Td
+(Un Data Lake almacena grandes cantidades de datos en su formato original \(estructurados, semiestructurados y) Tj
+T* (no estructurados\) hasta que se necesiten. A diferencia de un data warehouse, aplica el esquema en la lectura,) Tj
+T* (ofreciendo gran flexibilidad.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 683.8899999999999864 Td
+(22. YARN) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 667.8899999999999864 Td
+([Big Data]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 653.8899999999999864 Td
+(Gestor de recursos y planificación de Hadoop.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 638.8899999999999864 Td
+(YARN \(Yet Another Resource Negotiator\) es la capa de gestión de recursos de Hadoop. Coordina la asignación) Tj
+T* (de CPU y memoria entre las aplicaciones del clúster mediante el ResourceManager y los NodeManagers,) Tj
+T* (permitiendo ejecutar múltiples motores de procesamiento.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 581.8899999999999864 Td
+(23. ETL / ELT) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 565.8899999999999864 Td
+([Big Data]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 551.8899999999999864 Td
+(Extracción, transformación y carga de datos.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 536.8899999999999864 Td
+(ETL \(Extract, Transform, Load\) es el proceso de extraer datos de diversas fuentes, transformarlos y cargarlos en) Tj
+T* (un destino analítico. En ELT, la transformación ocurre tras la carga aprovechando la potencia del almacén. Son) Tj
+T* (fundamentales en pipelines de datos.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 479.8899999999999864 Td
+(24. Normalización \(Min-Max\)) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 463.8899999999999864 Td
+([Preprocesamiento]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 449.8899999999999864 Td
+(Escala los valores al rango [0, 1].) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 434.8899999999999864 Td
+(La normalización Min-Max reescala cada característica a un rango fijo, normalmente [0, 1], mediante \(x - min\) /) Tj
+T* (\(max - min\). Es útil cuando se requieren valores acotados, como en redes neuronales o algoritmos basados en) Tj
+T* (distancia.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 377.8899999999999864 Td
+(25. Estandarización \(Z-score\)) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 361.8899999999999864 Td
+([Preprocesamiento]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 347.8899999999999864 Td
+(Centra en media 0 y desviación 1.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 332.8899999999999864 Td
+(La estandarización transforma cada variable restando su media y dividiendo por su desviación estándar \(z = \(x -) Tj
+T* (¼ \)   /  Ã \) ,   r e s u l t a n d o   e n   m e d i a   0   y   v a r i a n z a   1 .   E s   r e c o m e n d a b l e   p a r a   a l g o r i t m o s   s e n s i b l e s   a   l a   e s c a l a   c o m o   S V M ,) Tj
+T* (PCA o regresión regularizada.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 275.8899999999999864 Td
+(26. One-Hot Encoding) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 259.8899999999999864 Td
+([Preprocesamiento]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 245.8899999999999864 Td
+(Convierte categorías en columnas binarias.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 230.8899999999999864 Td
+(One-Hot Encoding transforma una variable categórica en varias columnas binarias, una por cada categoría) Tj
+T* (posible, asignando 1 a la categoría presente y 0 al resto. Evita imponer un orden artificial, pero aumenta la) Tj
+T* (dimensionalidad con muchas categorías.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 173.8899999999999864 Td
+(27. Label Encoding) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 157.8899999999999864 Td
+([Preprocesamiento]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 143.8899999999999864 Td
+(Asigna un entero a cada categoría.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 128.8899999999999864 Td
+(Label Encoding convierte cada categoría en un número entero único. Es compacto y adecuado para variables) Tj
+T* (ordinales o modelos basados en árboles, pero puede introducir un orden falso en variables nominales si lo usa) Tj
+T* (un modelo lineal.) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.58 0.639 0.722 rg
+492.1999999999999886 24. Td
+(Página 4 de 8) Tj
+ET
+endstream
+endobj
+11 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 12 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 5029
+>>
+stream
+0.200025 w
+0.89 0.91 0.94 RG
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 785.8899999999999864 Td
+(28. Manejo de Valores Faltantes) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 769.8899999999999864 Td
+([Preprocesamiento]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 755.8899999999999864 Td
+(Imputación o eliminación de datos ausentes.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 740.8899999999999864 Td
+(El manejo de valores faltantes incluye estrategias como eliminar filas/columnas, imputar con media, mediana o) Tj
+T* (moda, usar modelos predictivos \(KNN, MICE\) o marcar la ausencia con indicadores. La elección depende del) Tj
+T* (porcentaje y el patrón de los datos faltantes.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 683.8899999999999864 Td
+(29. Detección de Outliers) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 667.8899999999999864 Td
+([Preprocesamiento]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 653.8899999999999864 Td
+(Identificación de valores atípicos.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 638.8899999999999864 Td
+(La detección de outliers localiza observaciones que se desvían notablemente del resto, usando métodos como el) Tj
+T* (rango intercuartílico \(IQR\), z-score, boxplots o algoritmos como Isolation Forest. Tratarlos correctamente mejora) Tj
+T* (la robustez del modelo.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 581.8899999999999864 Td
+(30. Feature Engineering) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 565.8899999999999864 Td
+([Preprocesamiento]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 551.8899999999999864 Td
+(Creación de nuevas variables informativas.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 536.8899999999999864 Td
+(La ingeniería de características consiste en crear, transformar o combinar variables para mejorar el rendimiento) Tj
+T* (del modelo. Incluye extracción de fechas, agregaciones, interacciones, binning y transformaciones logarítmicas,) Tj
+T* (aprovechando el conocimiento del dominio.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 479.8899999999999864 Td
+(31. Selección de Características) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 463.8899999999999864 Td
+([Preprocesamiento]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 449.8899999999999864 Td
+(Elegir las variables más relevantes.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 434.8899999999999864 Td
+(La selección de características reduce el conjunto de variables conservando las más informativas mediante) Tj
+T* (métodos de filtro \(correlación, chi-cuadrado\), envoltura \(RFE\) o embebidos \(importancia de árboles, Lasso\).) Tj
+T* (Mejora la generalización y reduce el sobreajuste.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 377.8899999999999864 Td
+(32. División Train/Test) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 361.8899999999999864 Td
+([Preprocesamiento]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 347.8899999999999864 Td
+(Separar datos de entrenamiento y prueba.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 332.8899999999999864 Td
+(La división Train/Test separa el conjunto de datos en una parte para entrenar el modelo y otra para evaluarlo de) Tj
+T* (forma imparcial. Es habitual reservar un 20-30% para prueba y usar validación cruzada para una estimación más) Tj
+T* (robusta del rendimiento.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 275.8899999999999864 Td
+(33. Validación Cruzada) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 259.8899999999999864 Td
+([Preprocesamiento]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 245.8899999999999864 Td
+(Evaluación rotando particiones de datos.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 230.8899999999999864 Td
+(La validación cruzada \(k-fold\) divide los datos en k particiones, entrenando con k-1 y evaluando con la restante,) Tj
+T* (rotando el proceso. Promediar los resultados ofrece una estimación más fiable del rendimiento y reduce la) Tj
+T* (dependencia de una única división.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 173.8899999999999864 Td
+(34. Balanceo de Clases \(SMOTE\)) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 157.8899999999999864 Td
+([Preprocesamiento]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 143.8899999999999864 Td
+(Corrige conjuntos de datos desbalanceados.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 128.8899999999999864 Td
+(El balanceo de clases aborda el desbalance entre categorías mediante sobremuestreo \(SMOTE, que genera) Tj
+T* (ejemplos sintéticos\), submuestreo o ponderación de clases. Es crucial cuando la clase minoritaria es la de) Tj
+T* (interés, como en detección de fraude.) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.58 0.639 0.722 rg
+492.1999999999999886 24. Td
+(Página 5 de 8) Tj
+ET
+endstream
+endobj
+13 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 14 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 4762
+>>
+stream
+0.200025 w
+0.89 0.91 0.94 RG
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 785.8899999999999864 Td
+(35. Accuracy \(Exactitud\)) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 769.8899999999999864 Td
+([Métricas]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 755.8899999999999864 Td
+(Proporción de predicciones correctas.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 740.8899999999999864 Td
+(La exactitud mide el porcentaje de predicciones correctas sobre el total: \(VP + VN\) / total. Es intuitiva, pero) Tj
+T* (engañosa en conjuntos de datos desbalanceados, donde una clase dominante puede inflar el valor sin reflejar el) Tj
+T* (rendimiento real.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 683.8899999999999864 Td
+(36. Precision \(Precisión\)) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 667.8899999999999864 Td
+([Métricas]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 653.8899999999999864 Td
+(De lo predicho positivo, cuánto acierta.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 638.8899999999999864 Td
+(La precisión es la proporción de verdaderos positivos entre todas las predicciones positivas: VP / \(VP + FP\).) Tj
+T* (Responde a "de los casos que predije como positivos, ¿cuántos lo eran realmente?" y es clave cuando los falsos) Tj
+T* (positivos son costosos.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 581.8899999999999864 Td
+(37. Recall \(Sensibilidad\)) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 565.8899999999999864 Td
+([Métricas]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 551.8899999999999864 Td
+(De los positivos reales, cuántos detecta.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 536.8899999999999864 Td
+(El recall \(o sensibilidad\) es la proporción de verdaderos positivos entre todos los positivos reales: VP / \(VP +) Tj
+T* (FN\). Responde a "de todos los casos positivos reales, ¿cuántos detecté?" y es vital cuando los falsos negativos) Tj
+T* (son críticos \(ej. diagnóstico\).) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 479.8899999999999864 Td
+(38. F1-Score) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 463.8899999999999864 Td
+([Métricas]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 449.8899999999999864 Td
+(Media armónica de precisión y recall.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 434.8899999999999864 Td
+(El F1-Score combina precisión y recall en una sola métrica mediante su media armónica: 2 · \(P · R\) / \(P + R\). Es) Tj
+T* (útil cuando se busca un equilibrio entre ambos y en problemas con clases desbalanceadas.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 390.8899999999999864 Td
+(39. ROC-AUC) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 374.8899999999999864 Td
+([Métricas]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 360.8899999999999864 Td
+(Área bajo la curva ROC.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 345.8899999999999864 Td
+(La curva ROC representa la tasa de verdaderos positivos frente a la de falsos positivos a distintos umbrales. El) Tj
+T* (AUC \(área bajo la curva\) resume la capacidad del modelo para distinguir entre clases: 1.0 es perfecto y 0.5) Tj
+T* (equivale al azar.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 288.8899999999999864 Td
+(40. Matriz de Confusión) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 272.8899999999999864 Td
+([Métricas]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 258.8899999999999864 Td
+(Tabla de aciertos y errores por clase.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 243.8899999999999864 Td
+(La matriz de confusión cruza las predicciones con los valores reales mostrando verdaderos positivos, verdaderos) Tj
+T* (negativos, falsos positivos y falsos negativos. Es la base para calcular precisión, recall, F1 y otras métricas de) Tj
+T* (clasificación.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 186.8899999999999864 Td
+(41. RMSE) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 170.8899999999999864 Td
+([Métricas]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 156.8899999999999864 Td
+(Raíz del error cuadrático medio.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 141.8899999999999864 Td
+(El RMSE \(Root Mean Squared Error\) es la raíz cuadrada del promedio de los errores al cuadrado. Penaliza) Tj
+T* (fuertemente los errores grandes y se expresa en las mismas unidades que la variable objetivo, facilitando su) Tj
+T* (interpretación en regresión.) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.58 0.639 0.722 rg
+492.1999999999999886 24. Td
+(Página 6 de 8) Tj
+ET
+endstream
+endobj
+15 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 16 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 4923
+>>
+stream
+0.200025 w
+0.89 0.91 0.94 RG
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 785.8899999999999864 Td
+(42. MAE) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 769.8899999999999864 Td
+([Métricas]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 755.8899999999999864 Td
+(Error absoluto medio.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 740.8899999999999864 Td
+(El MAE \(Mean Absolute Error\) es el promedio de los valores absolutos de los errores. A diferencia del RMSE,) Tj
+T* (trata todos los errores por igual sin penalizar especialmente los grandes, lo que lo hace más robusto frente a) Tj
+T* (outliers.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 683.8899999999999864 Td
+(43. R² \(Coeficiente de Determinación\)) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 667.8899999999999864 Td
+([Métricas]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 653.8899999999999864 Td
+(Varianza explicada por el modelo.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 638.8899999999999864 Td
+(El R² indica qué proporción de la varianza de la variable objetivo es explicada por el modelo, en un rango) Tj
+T* (habitual de 0 a 1. Un valor cercano a 1 indica buen ajuste, mientras que valores negativos señalan un modelo) Tj
+T* (peor que la media.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 581.8899999999999864 Td
+(44. MSE) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 565.8899999999999864 Td
+([Métricas]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 551.8899999999999864 Td
+(Error cuadrático medio.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 536.8899999999999864 Td
+(El MSE \(Mean Squared Error\) promedia los errores al cuadrado entre predicciones y valores reales. Es la) Tj
+T* (función de pérdida más usada en regresión, derivable y sensible a outliers; su raíz cuadrada es el RMSE.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 492.8899999999999864 Td
+(45. Matriz de Correlación) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 476.8899999999999864 Td
+([Matriz de Correlación]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 462.8899999999999864 Td
+(Tabla de correlaciones entre variables numéricas.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 447.8899999999999864 Td
+(Una matriz de correlación muestra el coeficiente de correlación \(normalmente de Pearson, de -1 a 1\) entre cada) Tj
+T* (par de variables numéricas. Ayuda a identificar relaciones lineales, redundancia y multicolinealidad. En el dataset) Tj
+T* (sísmico se calcula entre magnitude, depth_km, sig, nst, gap, rms, felt, cdi y mmi.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 390.8899999999999864 Td
+(46. magnitude) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 374.8899999999999864 Td
+([Matriz de Correlación]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 360.8899999999999864 Td
+(Magnitud del sismo \(energía liberada\).) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 345.8899999999999864 Td
+(La variable magnitude representa la magnitud del terremoto, una medida logarítmica de la energía liberada en el) Tj
+T* (foco sísmico. Suele correlacionarse positivamente con la significancia \(sig\) y con el número de reportes sentidos) Tj
+T* (\(felt\), siendo una de las variables más relevantes del dataset.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 288.8899999999999864 Td
+(47. depth_km) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 272.8899999999999864 Td
+([Matriz de Correlación]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 258.8899999999999864 Td
+(Profundidad del hipocentro en kilómetros.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 243.8899999999999864 Td
+(La variable depth_km indica la profundidad en kilómetros a la que se origina el sismo. Sismos superficiales) Tj
+T* (suelen percibirse con mayor intensidad en superficie, por lo que esta variable puede correlacionarse de forma) Tj
+T* (negativa con la intensidad percibida \(mmi, cdi\).) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 186.8899999999999864 Td
+(48. sig) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 170.8899999999999864 Td
+([Matriz de Correlación]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 156.8899999999999864 Td
+(Significancia del evento sísmico.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 141.8899999999999864 Td
+(La variable sig \(significance\) es un índice calculado por el USGS que cuantifica la importancia del evento) Tj
+T* (combinando magnitud, número de reportes y daño potencial. Valores altos indican eventos más significativos,) Tj
+T* (por lo que correlaciona fuertemente con magnitude y felt.) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.58 0.639 0.722 rg
+492.1999999999999886 24. Td
+(Página 7 de 8) Tj
+ET
+endstream
+endobj
+17 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 18 0 R
+>>
+endobj
+18 0 obj
+<<
+/Length 4157
+>>
+stream
+0.200025 w
+0.89 0.91 0.94 RG
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 785.8899999999999864 Td
+(49. nst) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 769.8899999999999864 Td
+([Matriz de Correlación]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 755.8899999999999864 Td
+(Número de estaciones que registraron el sismo.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 740.8899999999999864 Td
+(La variable nst \(number of stations\) indica cuántas estaciones sismográficas se utilizaron para determinar la) Tj
+T* (localización del evento. Un mayor número de estaciones suele mejorar la precisión de la localización y reduce el) Tj
+T* (valor de gap.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 683.8899999999999864 Td
+(50. gap) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 667.8899999999999864 Td
+([Matriz de Correlación]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 653.8899999999999864 Td
+(Mayor brecha azimutal entre estaciones.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 638.8899999999999864 Td
+(La variable gap es la mayor separación azimutal \(en grados\) entre estaciones que registraron el evento. Un gap) Tj
+T* (pequeño indica una buena cobertura geométrica y una localización más fiable; valores grandes implican mayor) Tj
+T* (incertidumbre en la ubicación.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 581.8899999999999864 Td
+(51. rms) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 565.8899999999999864 Td
+([Matriz de Correlación]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 551.8899999999999864 Td
+(Error cuadrático medio de los tiempos de llegada.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 536.8899999999999864 Td
+(La variable rms \(root mean square\) mide el error cuadrático medio entre los tiempos de llegada observados y) Tj
+T* (calculados de las ondas sísmicas. Valores bajos indican un buen ajuste del modelo de localización del sismo.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 492.8899999999999864 Td
+(52. felt) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 476.8899999999999864 Td
+([Matriz de Correlación]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 462.8899999999999864 Td
+(Número de reportes de personas que lo sintieron.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 447.8899999999999864 Td
+(La variable felt cuenta cuántos reportes ciudadanos \("Did You Feel It?"\) indican que el sismo fue percibido. Está) Tj
+T* (correlacionada con la magnitud y la intensidad percibida, aunque también depende de la densidad de población) Tj
+T* (cercana al epicentro.) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 390.8899999999999864 Td
+(53. cdi) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 374.8899999999999864 Td
+([Matriz de Correlación]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 360.8899999999999864 Td
+(Intensidad reportada por la comunidad.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 345.8899999999999864 Td
+(La variable cdi \(Community Determined Intensity\) es la intensidad máxima reportada por la comunidad a través) Tj
+T* (de cuestionarios ciudadanos. Se relaciona con la intensidad instrumental \(mmi\) y con el número de reportes) Tj
+T* (\(felt\).) Tj
+ET
+BT
+/F2 13 Tf
+14.9499999999999993 TL
+0.059 0.09 0.165 rg
+48. 288.8899999999999864 Td
+(54. mmi) Tj
+ET
+BT
+/F3 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 272.8899999999999864 Td
+([Matriz de Correlación]) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.278 0.333 0.412 rg
+48. 258.8899999999999864 Td
+(Intensidad de Mercalli modificada estimada.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 243.8899999999999864 Td
+(La variable mmi \(Modified Mercalli Intensity\) representa la intensidad instrumental máxima estimada del) Tj
+T* (sacudimiento del terreno. Junto con cdi describe los efectos percibidos del sismo y suele correlacionarse) Tj
+T* (negativamente con la profundidad \(depth_km\).) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.58 0.639 0.722 rg
+492.1999999999999886 24. Td
+(Página 8 de 8) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R ]
+/Count 8
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+23 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+24 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+25 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+26 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+27 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+28 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+29 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+30 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+31 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+32 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 19 0 R
+/F2 20 0 R
+/F3 21 0 R
+/F4 22 0 R
+/F5 23 0 R
+/F6 24 0 R
+/F7 25 0 R
+/F8 26 0 R
+/F9 27 0 R
+/F10 28 0 R
+/F11 29 0 R
+/F12 30 0 R
+/F13 31 0 R
+/F14 32 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+33 0 obj
+<<
+/Producer (jsPDF 2.5.2)
+/CreationDate (D:20260617033539-00'00')
+>>
+endobj
+34 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 35
+0000000000 65535 f 
+0000040430 00000 n 
+0000042298 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000005186 00000 n 
+0000005323 00000 n 
+0000010493 00000 n 
+0000010630 00000 n 
+0000015595 00000 n 
+0000015733 00000 n 
+0000020791 00000 n 
+0000020930 00000 n 
+0000026012 00000 n 
+0000026151 00000 n 
+0000030966 00000 n 
+0000031105 00000 n 
+0000036081 00000 n 
+0000036220 00000 n 
+0000040533 00000 n 
+0000040659 00000 n 
+0000040790 00000 n 
+0000040924 00000 n 
+0000041062 00000 n 
+0000041186 00000 n 
+0000041315 00000 n 
+0000041447 00000 n 
+0000041583 00000 n 
+0000041711 00000 n 
+0000041838 00000 n 
+0000041967 00000 n 
+0000042100 00000 n 
+0000042202 00000 n 
+0000042551 00000 n 
+0000042637 00000 n 
+trailer
+<<
+/Size 35
+/Root 34 0 R
+/Info 33 0 R
+/ID [ <B07A0E1BA726F5BD3E2D802302897BD9> <B07A0E1BA726F5BD3E2D802302897BD9> ]
+>>
+startxref
+42741
+%%EOF

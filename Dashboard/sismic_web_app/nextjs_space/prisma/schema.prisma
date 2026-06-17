@@ -1,0 +1,65 @@
+generator client {
+    provider = "prisma-client-js"
+    binaryTargets = ["native", "linux-musl-arm64-openssl-3.0.x"]
+}
+
+datasource db {
+    provider = "postgresql"
+    url      = env("DATABASE_URL")
+}
+
+model Earthquake {
+  id          String   @id
+  magnitude   Float
+  magType     String?  @map("mag_type")
+  depthKm     Float    @map("depth_km")
+  longitude   Float
+  latitude    Float
+  place       String?
+  eventTime   DateTime @map("event_time")
+  eventType   String?  @map("event_type")
+  status      String?
+  alert       String?
+  tsunami     Int      @default(0)
+  sig         Int      @default(0)
+  felt        Float?   @default(0)
+  cdi         Float?   @default(0)
+  mmi         Float?   @default(0)
+  net         String?
+  nst         Int?     @default(0)
+  dmin        Float?   @default(0)
+  rms         Float?   @default(0)
+  gap         Float?   @default(0)
+  url         String?
+  region      String?  @default("global")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  @@index([eventTime])
+  @@index([magnitude])
+  @@index([region])
+  @@map("earthquakes")
+}
+
+model Extraction {
+  id          String   @id @default(cuid())
+  region      String
+  startDate   String   @map("start_date")
+  endDate     String   @map("end_date")
+  minMag      Float    @map("min_mag")
+  recordCount Int      @map("record_count")
+  status      String   @default("completed")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  @@map("extractions")
+}
+
+model AnalysisResult {
+  id          String   @id @default(cuid())
+  modelType   String   @map("model_type")
+  metrics     String
+  parameters  String
+  region      String?  @default("global")
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  @@map("analysis_results")
+}
